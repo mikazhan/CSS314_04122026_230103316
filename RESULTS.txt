@@ -1,0 +1,25 @@
+============================================================================================================
+ GUSTAFSON'S LAW - WEAK-SCALING VERIFICATION REPORT
+ generated : 2026-12-04 11:02:03 +05
+ host(s)   : MacBook-Air-Meruert-2.local   cpus: 8
+ alpha_p = (T_setup + T_reduce)/Tp   E_weak = T1/Tp   S_scaled = p - alpha_p*(p-1)   S_emp = p*T1/Tp
+============================================================================================================
+
+ [task1] Monte Carlo (embarrassingly parallel)
+ ----------------------------------------------------------------------------------------------------------
+ mode   p  n  W(p)/W1     Tp [s]   Tsetup   Treduce   alpha_p   E_weak  S_scaled   S_emp  digest      
+ ----------------------------------------------------------------------------------------------------------
+ -      1  3    1.000     194.46    0.125     0.000   0.00064    1.000     1.000   1.000  c4a36945078c
+ -      2  3    2.000     206.17    0.122     0.000   0.00059    0.943     1.999   1.886  bb05382c81ae
+ -      4  3    4.000     256.76    0.142     0.000   0.00056    0.757     3.998   3.029  9e329511f57b
+ -      8  3    8.000     422.14    0.195     0.004   0.00047    0.461     7.997   3.685  36d6ca800788
+
+============================================================================================================
+ cumulative recorded execution :     3446.5 s (57.4 min)   gate >= 0 s
+ git commits so far            : 2   span 57.6 min   (final RESULTS commit not yet included)
+ WARN : only 2 commits before RESULTS commit (need >= 6 total)
+ FAIL : task2: missing logs/task2.jsonl
+ FAIL : task3: missing logs/task3.jsonl
+ FAIL : task4: missing logs/task4.jsonl
+ VERDICT : FAIL
+============================================================================================================
